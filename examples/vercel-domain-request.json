@@ -1,0 +1,11 @@
+{
+  "provider": "vercel",
+  "action": "registrar.domain.buy",
+  "subject": "dearpediatrician.com",
+  "constraints": {
+    "maxAmountUsd": 25,
+    "years": 1,
+    "autoRenew": false,
+    "projectIdOrName": "dearpediatrician"
+  }
+}

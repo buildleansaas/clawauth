@@ -1,0 +1,26 @@
+{
+  "name": "clawauth",
+  "version": "0.0.0",
+  "private": false,
+  "type": "module",
+  "description": "Human-in-the-loop authorization gateway for AI agent actions.",
+  "bin": {
+    "clawauth": "./bin/clawauth.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo:vercel-domain": "node ./bin/clawauth.js prepare-vercel-domain --domain dearpediatrician.com --project dearpediatrician --years 1 --max-usd 25 --auto-renew false"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "agents",
+    "approval",
+    "authorization",
+    "human-in-the-loop",
+    "oauth",
+    "vercel"
+  ],
+  "license": "MIT"
+}
